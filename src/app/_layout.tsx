@@ -1,19 +1,18 @@
 import { Stack } from "expo-router";
+import { ROUTES, ROUTES_PATH } from "../../constants";
 
 export default function RootLayout() {
   return (
     <Stack>
       <Stack.Screen
-        name="index"
+        name={ROUTES.index}
         options={{
-          title: "Music App with",
           headerShown: false,
         }}
       />
       <Stack.Screen
-        name="music-details"
+        name={ROUTES_PATH.musicDetails}
         options={{
-          title: "Music App with",
           headerShown: false,
         }}
       />

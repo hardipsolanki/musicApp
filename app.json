@@ -35,6 +35,22 @@
             "imageWidth": 76
           }
         }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow $(MUSIC_APP) to access your photos.",
+          "savePhotosPermission": "Allow $(MUSIC_APP) to save photos.",
+          "isAccessMediaLocationEnabled": true,
+          "granularPermissions": ["audio", "photo"]
+        }
+      ],
+
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow $(MUSIC_APP) to access your microphone."
+        }
       ]
     ],
     "experiments": {
